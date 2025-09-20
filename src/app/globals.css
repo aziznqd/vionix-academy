@@ -1,0 +1,269 @@
+@import "tailwindcss";
+
+
+
+@theme base {
+
+  --breakpoint-ml: 425px;
+  --breakpoint-cb: 1440px;
+
+  /*========================
+    PRIMARY COLOR (BLUE 1)
+  ======================= */
+  --color-primary-blue1-50: #E6E7FE;
+  --color-primary-blue1-100: #D9DBFD;
+  --color-primary-blue1-200: #B0B4FC;
+  --color-primary-blue1-300: #000CF4;
+  --color-primary-blue1-400: #000BDC;
+  --color-primary-blue1-500: #000AC3;
+  --color-primary-blue1-600: #0009B7;
+  --color-primary-blue1-700: #000792;
+  --color-primary-blue1-800: #00056E;
+  --color-primary-blue1-900: #000455;
+
+
+  /*========================
+    PRIMARY COLOR (BLUE 2)
+  ======================= */
+  --color-primary-blue2-50: #E9E6F4;
+  --color-primary-blue2-100: #DED9EF;
+  --color-primary-blue2-200: #BAB0DE;
+  --color-primary-blue2-300: #200095;
+  --color-primary-blue2-400: #1D0086;
+  --color-primary-blue2-500: #1A0077;
+  --color-primary-blue2-600: #180070;
+  --color-primary-blue2-700: #130059;
+  --color-primary-blue2-800: #0E0043;
+  --color-primary-blue2-900: #0B0034;
+
+  /*========================
+    PRIMARY COLOR (VIOLET 2)
+  ======================= */
+  --color-primary-violet2-50: #FBE9F1;
+  --color-primary-violet2-100: #F9DEEA;
+  --color-primary-violet2-200: #F2BAD4;
+  --color-primary-violet2-300: #D62173;
+  --color-primary-violet2-400: #C11E68;
+  --color-primary-violet2-500: #AB1A5C;
+  --color-primary-violet2-600: #A11956;
+  --color-primary-violet2-700: #801445;
+  --color-primary-violet2-800: #600F34;
+  --color-primary-violet2-900: #4B0C28;
+
+  /*========================
+    PRIMARY COLOR (VIOLET 1)
+  ======================= */
+  --color-primary-violet1-50: #F0E9FA;
+  --color-primary-violet1-100: #E9DDF7;
+  --color-primary-violet1-200: #D1BAEF;
+  --color-primary-violet1-300: #6A1FCC;
+  --color-primary-violet1-400: #5F1C88;
+  --color-primary-violet1-500: #5519A3;
+  --color-primary-violet1-600: #501799;
+  --color-primary-violet1-700: #40137E;
+  --color-primary-violet1-800: #300E5C;
+  --color-primary-violet1-900: #250B47;
+
+
+  /* =======================
+    Secondary (WHITE)
+  ======================= */
+  --color-secondary-white-50: #FDFDFD;
+  --color-secondary-white-100: #FBFBFB;
+  --color-secondary-white-200: #F7F7F7;
+  --color-secondary-white-300: #E6E6E6;
+  --color-secondary-white-400: #CFCFCF;
+  --color-secondary-white-500: #B8B8B8;
+  --color-secondary-white-600: #ADADAD;
+  --color-secondary-white-700: #8A8A8A;
+  --color-secondary-white-800: #676767;
+  --color-secondary-white-900: #515151;
+
+  /*========================
+    TEXT COLORS
+  ======================= */
+  --color-text-100: #FFFFFF;
+  --color-text-200: #E0E0E0;
+  --color-text-300: #909090;
+  --color-text-400: #3A3A3A;
+  --color-text-500: #202020;
+
+  /*========================
+    BASIC COLORS
+  ======================= */
+  --color-basic-white: #FFFFFF;
+  --color-basic-gray: #F5F6F7;
+  --color-basic-grayliner: #C6C6C8;
+
+  /*========================
+    SYSTEM COLORS
+  ======================= */
+  --color-error: #FF3B30;
+  --color-success: #34C759;
+  --color-attention: #FF9500;
+  --color-information: #007AFF;
+
+  /* =======================
+    TYPOGRAPHY SCALE
+  ======================= */
+  --text-h1: 4.5rem;
+  --text-h2: 3.75rem;
+  --text-h3: 3rem;
+  --text-h4: 2.25rem;
+  --text-h5: 1.5rem;
+  --text-h6: 1.25rem;
+  --text-body1: 1rem;
+  --text-body2: 0.875rem;
+  --text-caption: 0.75rem;
+
+  /* Letter-spacing dəyişənləri */
+  --tracking-h1: -0.02em;
+  --tracking-h2: -0.02em;
+  --tracking-h3: -0.015em;
+  --tracking-h4: -0.015em;
+  --tracking-h5: -0.013em;
+  --tracking-h6: -0.013em;
+  --tracking-body1: -0.0075em;
+  --tracking-body2: -0.0075em;
+  --tracking-caption: -0.003em;
+
+  /* =======================
+     FONTS
+  ======================= */
+  --font-mont: var(--font-mont);
+}
+
+@layer components {
+
+
+
+  /* Button Primary */
+
+  .primarybtn {
+    @apply bg-primary-violet1-500 text-text-100 hover:bg-transparent hover:text-primary-violet1-500 shadow-[inset_0px_0px_0px_1px_var(--color-primary-violet1-500)] transition-all duration-150 cursor-pointer;
+
+  }
+
+  .secondarybtn {
+    @apply hover:bg-primary-violet1-500 hover:text-text-100 bg-white text-primary-violet1-500 shadow-[inset_0px_0px_0px_1px_var(--color-primary-violet1-500)] transition-all duration-150 cursor-pointer;
+
+  }
+}
+
+
+.container {
+  max-width: 1440px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 4.5rem;
+  padding-right: 4.5rem;
+
+  @media screen and (max-width: 1248px) {
+    padding-left: 1.2rem;
+    padding-right: 1.2rem;
+
+  }
+
+  @media screen and (max-width: 768px) {
+    padding-left: 1rem;
+    padding-right: 1rem;
+
+  }
+}
+
+.bggradient {
+  background-size: 100% 100%;
+  background-position: 0px 0px, 0px 0px, 0px 0px, 0px 0px, 0px 0px, 0px 0px;
+  background-image: radial-gradient(49% 81% at 0% 100%, #E7C0FF 0%, #073AFF00 100%), radial-gradient(100% 100% at 0% 118%, #C0F0FF 0%, #073AFF00 100%), radial-gradient(20% 20% at 103% -1%, #FEDEFF 0%, #FFFFFF00 100%), radial-gradient(40% 40% at 72% 22%, #FEBDFF 0%, #073AFF00 100%), radial-gradient(20% 20% at 52% -11%, #C0F0FF 0%, #073AFF00 100%), radial-gradient(50% 50% at 50% -10%, #93AAFF 0%, #FFFFFF00 100%);
+}
+
+.bggradient2 {
+  background-size: 100% 100%;
+  background-position: 0px 0px, 0px 0px;
+  background-image: radial-gradient(75% 75% at 90% 73%, #f3edfb 0%, #073AFF00 100%), radial-gradient(75% 75% at 8% 64%, #f7f4fc 0%, #073AFF00 100%);
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-33.3333%);
+  }
+}
+
+.animate-scroll {
+  animation: scroll 12s linear infinite;
+}
+
+.pause-on-hover:hover .animate-scroll {
+  animation-play-state: paused;
+}
+
+.cardinfointroicon {
+
+  width: 24px;
+  height: 24px;
+
+  @media screen and (min-width: 1024px) {
+    width: 48px;
+    height: 48px;
+
+  }
+
+}
+
+.stepCardIcon {
+  svg {
+    path {
+      stroke: black
+    }
+  }
+}
+
+.stepCardIcon:hover {
+  svg {
+    path {
+      stroke: white
+    }
+
+  }
+}
+
+.hidescroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.hidescroll {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+.footericon {
+  svg {
+    path {
+      fill: black
+    }
+  }
+
+  :hover {
+    svg {
+      path {
+        fill: var(--color-primary-violet1-800)
+      }
+    }
+  }
+}
+
+body {
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
